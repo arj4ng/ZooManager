@@ -22,16 +22,16 @@
                 // Ob das Tier vom Aussterben bedroht ist (Standard: false)
                 var istVomAussterbenBedroht: Bool = false
     
-                // Spezies des Tiers, z.B. "Löwe", "Hund", ...
-                var spezies: String
-    
-                // Memberwise-Initializer
-                init(name: String, alter: Int, istVomAussterbenBedroht: Bool = false, spezies: String) {
-                        self.name = name
-                        self.alter = alter
-                        self.istVomAussterbenBedroht = istVomAussterbenBedroht
-                        self.spezies = spezies
-                    }
+            // Spezies des Tiers als Enum (z.B. .loewe, .tiger, ...)
+            var spezies: Spezies
+
+            // Memberwise-Initializer
+            init(name: String, alter: Int, spezies: Spezies, istVomAussterbenBedroht: Bool = false) {
+                    self.name = name
+                    self.alter = alter
+                    self.spezies = spezies
+                    self.istVomAussterbenBedroht = istVomAussterbenBedroht
+                }
             
 // MARK: Task #160 - Beschreibung
 
