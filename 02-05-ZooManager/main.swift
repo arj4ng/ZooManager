@@ -149,9 +149,9 @@ print("\n+---[ Ende TASK #167 ]----------------------+\n")
 pause(0.5)
 
 
-// MARK: +---[ Task #168 - Spezialisierung ]-----------------+
-// MARK: | Erstellen von Subklassen-Instanzen und Zoo-Test   |
-// MARK: +---------------------------------------------------+ 
+// MARK: +---[ Task #168 - Spezialisierung ]---------------+
+// MARK: | Erstellen von Subklassen-Instanzen und Zoo-Test |
+// MARK: +-------------------------------------------------+
 
 print("\n+---[ Task #168 - Spezialisierung ]-------------------" +
 "\n")
