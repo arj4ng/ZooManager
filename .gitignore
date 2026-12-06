@@ -1,0 +1,23 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode user-specific settings
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+
+# Build artifacts
+DerivedData/
+build/
+.build/
+*.dSYM
+*.dSYM.zip
+
+# Compiled command-line executables
+/main
+/ZooManager
+
+# Swift Package Manager
+.swiftpm/
